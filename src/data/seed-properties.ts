@@ -1,0 +1,150 @@
+import { Property } from '@/types/property';
+
+export const seedProperties: Property[] = [
+  {
+    id: '1',
+    title: 'Casa en Nueva Córdoba con Pileta',
+    description: 'Hermosa casa de 3 dormitorios en el corazón de Nueva Córdoba. Cuenta con amplio jardín, pileta, cochera doble y quincho. Ideal para familia. Excelente ubicación cerca de parques y centros comerciales. Construcción de primera calidad con terminaciones de alto nivel.',
+    price: 185000,
+    currency: 'USD',
+    type: 'casa',
+    operation: 'venta',
+    address: 'Bv. Illia 500',
+    neighborhood: 'Nueva Córdoba',
+    city: 'Córdoba Capital',
+    bedrooms: 3,
+    bathrooms: 2,
+    area: 350,
+    coveredArea: 220,
+    images: [
+      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80',
+      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80',
+      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&q=80'
+    ],
+    features: ['Pileta', 'Cochera doble', 'Quincho', 'Jardín', 'Alarma', 'Calefacción central'],
+    createdAt: '2024-01-15T10:00:00Z',
+    updatedAt: '2024-01-15T10:00:00Z',
+    featured: true,
+    published: true
+  },
+  {
+    id: '2',
+    title: 'Departamento 2 Ambientes en Güemes',
+    description: 'Moderno departamento a estrenar en barrio Güemes. Cocina integrada, balcón con vista a la ciudad, amenities completos incluyendo gimnasio y sum. Edificio con seguridad 24hs. A metros de bares y restaurantes.',
+    price: 95000,
+    currency: 'USD',
+    type: 'departamento',
+    operation: 'venta',
+    address: 'Achavál Rodríguez 200',
+    neighborhood: 'Güemes',
+    city: 'Córdoba Capital',
+    bedrooms: 1,
+    bathrooms: 1,
+    area: 55,
+    coveredArea: 50,
+    images: [
+      'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80',
+      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80'
+    ],
+    features: ['Balcón', 'Gimnasio', 'SUM', 'Seguridad 24hs', 'A estrenar'],
+    createdAt: '2024-02-01T10:00:00Z',
+    updatedAt: '2024-02-01T10:00:00Z',
+    featured: true,
+    published: true
+  },
+  {
+    id: '3',
+    title: 'Alquiler Dpto 3 Dormitorios Centro',
+    description: 'Amplio departamento en pleno centro de Córdoba. 3 dormitorios, 2 baños, living comedor espacioso. Ideal para familia o profesionales. Cerca de todo: bancos, comercios, transporte público.',
+    price: 350000,
+    currency: 'ARS',
+    type: 'departamento',
+    operation: 'alquiler',
+    address: 'Av. Colón 150',
+    neighborhood: 'Centro',
+    city: 'Córdoba Capital',
+    bedrooms: 3,
+    bathrooms: 2,
+    area: 120,
+    coveredArea: 120,
+    images: [
+      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80',
+      'https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80'
+    ],
+    features: ['Luminoso', 'Ascensor', 'Portero', 'Calefacción'],
+    createdAt: '2024-02-10T10:00:00Z',
+    updatedAt: '2024-02-10T10:00:00Z',
+    featured: false,
+    published: true
+  },
+  {
+    id: '4',
+    title: 'Terreno en Cerro de las Rosas',
+    description: 'Excelente lote en una de las zonas más exclusivas de Córdoba. Ideal para construir la casa de tus sueños. Todos los servicios disponibles. Barrio tranquilo y seguro con excelentes vecinos.',
+    price: 120000,
+    currency: 'USD',
+    type: 'terreno',
+    operation: 'venta',
+    address: 'Rafael Núñez 4500',
+    neighborhood: 'Cerro de las Rosas',
+    city: 'Córdoba Capital',
+    area: 600,
+    images: [
+      'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80'
+    ],
+    features: ['Todos los servicios', 'Escritura inmediata', 'Zona residencial'],
+    createdAt: '2024-02-15T10:00:00Z',
+    updatedAt: '2024-02-15T10:00:00Z',
+    featured: true,
+    published: true
+  },
+  {
+    id: '5',
+    title: 'Local Comercial en Alta Córdoba',
+    description: 'Local comercial sobre avenida principal. Gran vidriera, excelente visibilidad. Ideal para cualquier rubro comercial. Zona de alto tránsito peatonal y vehicular. Baño y depósito incluidos.',
+    price: 75000,
+    currency: 'USD',
+    type: 'local',
+    operation: 'venta',
+    address: 'Av. Juan B. Justo 1200',
+    neighborhood: 'Alta Córdoba',
+    city: 'Córdoba Capital',
+    bathrooms: 1,
+    area: 80,
+    coveredArea: 80,
+    images: [
+      'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80'
+    ],
+    features: ['Vidriera', 'Depósito', 'Habilitación comercial', 'Excelente ubicación'],
+    createdAt: '2024-02-20T10:00:00Z',
+    updatedAt: '2024-02-20T10:00:00Z',
+    featured: false,
+    published: true
+  },
+  {
+    id: '6',
+    title: 'Casa Quinta en Villa Belgrano',
+    description: 'Espectacular casa quinta con todas las comodidades. 4 dormitorios, 3 baños, living comedor amplio, cocina completa. Parque con árboles frutales, pileta climatizada, parrillero y cancha de paddle. Ideal para disfrutar en familia.',
+    price: 320000,
+    currency: 'USD',
+    type: 'casa',
+    operation: 'venta',
+    address: 'Camino a La Calera km 5',
+    neighborhood: 'Villa Belgrano',
+    city: 'Córdoba Capital',
+    bedrooms: 4,
+    bathrooms: 3,
+    area: 2500,
+    coveredArea: 380,
+    images: [
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80',
+      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&q=80',
+      'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=800&q=80'
+    ],
+    features: ['Pileta climatizada', 'Cancha de paddle', 'Parrillero', 'Parque', 'Cochera triple', 'Seguridad perimetral'],
+    createdAt: '2024-03-01T10:00:00Z',
+    updatedAt: '2024-03-01T10:00:00Z',
+    featured: true,
+    published: true
+  }
+];
