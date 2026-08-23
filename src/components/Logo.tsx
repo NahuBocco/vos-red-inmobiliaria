@@ -36,8 +36,8 @@ export function Logo({
       >
         <defs>
           <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#0B1F3A" />
-            <stop offset="100%" stopColor="#1a3d5c" />
+            <stop offset="0%" stopColor="#002D54" />
+            <stop offset="100%" stopColor="#0a4a7a" />
           </linearGradient>
         </defs>
         <rect x="5" y="5" width="90" height="90" rx="12" fill="url(#logoGradient)" />
@@ -66,8 +66,8 @@ export function Logo({
         >
           <defs>
             <linearGradient id={`logoGradientFull-${size}`} x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#0B1F3A" />
-              <stop offset="100%" stopColor="#1a3d5c" />
+            <stop offset="0%" stopColor="#002D54" />
+            <stop offset="100%" stopColor="#0a4a7a" />
             </linearGradient>
           </defs>
           <rect x="5" y="5" width="90" height="90" rx="12" fill={`url(#logoGradientFull-${size})`} />
@@ -120,8 +120,8 @@ export function LogoIcon({ className = '', size = 48 }: { className?: string; si
     >
       <defs>
         <linearGradient id="logoGradientIcon" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#0B1F3A" />
-          <stop offset="100%" stopColor="#1a3d5c" />
+            <stop offset="0%" stopColor="#002D54" />
+            <stop offset="100%" stopColor="#0a4a7a" />
         </linearGradient>
       </defs>
       <rect x="5" y="5" width="90" height="90" rx="12" fill="url(#logoGradientIcon)" />
