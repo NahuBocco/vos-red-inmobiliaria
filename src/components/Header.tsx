@@ -10,27 +10,27 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 bg-white border-b border-[var(--border)] shadow-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
+        <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center">
-            <Logo size="md" />
+            <Logo size="sm" />
           </Link>
 
           <nav className="hidden md:flex items-center gap-8">
             <Link
               href="/"
-              className="text-[var(--foreground)] hover:text-[var(--accent)] transition-colors font-medium"
+              className="text-[var(--foreground)] hover:text-[var(--primary)] transition-colors font-medium"
             >
               Inicio
             </Link>
             <Link
               href="/propiedades"
-              className="text-[var(--foreground)] hover:text-[var(--accent)] transition-colors font-medium"
+              className="text-[var(--foreground)] hover:text-[var(--primary)] transition-colors font-medium"
             >
               Propiedades
             </Link>
             <Link
               href="/contacto"
-              className="text-[var(--foreground)] hover:text-[var(--accent)] transition-colors font-medium"
+              className="text-[var(--foreground)] hover:text-[var(--primary)] transition-colors font-medium"
             >
               Contacto
             </Link>
@@ -71,21 +71,21 @@ export function Header() {
             <div className="flex flex-col gap-4">
               <Link
                 href="/"
-                className="text-[var(--foreground)] hover:text-[var(--accent)] transition-colors font-medium"
+                className="text-[var(--foreground)] hover:text-[var(--primary)] transition-colors font-medium"
                 onClick={() => setMenuOpen(false)}
               >
                 Inicio
               </Link>
               <Link
                 href="/propiedades"
-                className="text-[var(--foreground)] hover:text-[var(--accent)] transition-colors font-medium"
+                className="text-[var(--foreground)] hover:text-[var(--primary)] transition-colors font-medium"
                 onClick={() => setMenuOpen(false)}
               >
                 Propiedades
               </Link>
               <Link
                 href="/contacto"
-                className="text-[var(--foreground)] hover:text-[var(--accent)] transition-colors font-medium"
+                className="text-[var(--foreground)] hover:text-[var(--primary)] transition-colors font-medium"
                 onClick={() => setMenuOpen(false)}
               >
                 Contacto

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { LogoFull } from './Logo';
+import { LogoIcon } from './Logo';
 
 export function Footer() {
   return (
@@ -7,37 +7,35 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <div className="mb-4">
-              <svg
-                width="140"
-                height="50"
-                viewBox="0 0 140 50"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <text
-                  x="4"
-                  y="32"
-                  fontFamily="system-ui, -apple-system, sans-serif"
-                  fontSize="28"
-                  fontWeight="700"
-                  fill="white"
+            <div className="mb-4 flex items-center gap-3">
+              <div className="bg-white/10 rounded-lg p-1">
+                <svg
+                  width="48"
+                  height="48"
+                  viewBox="0 0 100 100"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-label="√Vos"
                 >
-                  √Vos
-                </text>
-                <text
-                  x="4"
-                  y="46"
-                  fontFamily="system-ui, -apple-system, sans-serif"
-                  fontSize="10"
-                  fontWeight="500"
-                  fill="#0d9488"
-                  letterSpacing="0.5"
-                >
-                  RED INMOBILIARIA
-                </text>
-              </svg>
+                  <rect x="5" y="5" width="90" height="90" rx="12" fill="rgba(255,255,255,0.15)" />
+                  <path
+                    d="M25 45 L45 75 L75 25"
+                    stroke="white"
+                    strokeWidth="8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    fill="none"
+                  />
+                </svg>
+              </div>
+              <div>
+                <span className="font-bold text-xl">√Vos</span>
+                <span className="block text-xs text-gray-300 tracking-wider uppercase">Red Inmobiliaria</span>
+              </div>
             </div>
+            <p className="text-gray-300 text-sm italic mb-2">
+              El Mejor Comienzo
+            </p>
             <p className="text-gray-300 text-sm">
               Córdoba Capital, Argentina
             </p>
@@ -49,19 +47,19 @@ export function Footer() {
           <div>
             <h3 className="text-lg font-semibold mb-4">Navegación</h3>
             <nav className="flex flex-col gap-2">
-              <Link href="/" className="text-gray-300 hover:text-[var(--accent)] transition-colors">
+              <Link href="/" className="text-gray-300 hover:text-white transition-colors">
                 Inicio
               </Link>
-              <Link href="/propiedades" className="text-gray-300 hover:text-[var(--accent)] transition-colors">
+              <Link href="/propiedades" className="text-gray-300 hover:text-white transition-colors">
                 Propiedades
               </Link>
-              <Link href="/propiedades?operation=venta" className="text-gray-300 hover:text-[var(--accent)] transition-colors">
+              <Link href="/propiedades?operation=venta" className="text-gray-300 hover:text-white transition-colors">
                 Propiedades en Venta
               </Link>
-              <Link href="/propiedades?operation=alquiler" className="text-gray-300 hover:text-[var(--accent)] transition-colors">
+              <Link href="/propiedades?operation=alquiler" className="text-gray-300 hover:text-white transition-colors">
                 Propiedades en Alquiler
               </Link>
-              <Link href="/contacto" className="text-gray-300 hover:text-[var(--accent)] transition-colors">
+              <Link href="/contacto" className="text-gray-300 hover:text-white transition-colors">
                 Contacto
               </Link>
             </nav>
