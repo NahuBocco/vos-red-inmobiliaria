@@ -36,7 +36,7 @@ export function PropertyCard({ property }: PropertyCardProps) {
           />
           <div className="absolute top-3 left-3 flex gap-2">
             <span className={`px-3 py-1 rounded-full text-xs font-semibold text-white ${
-              property.operation === 'venta' ? 'bg-[var(--primary)]' : 'bg-[var(--accent)]'
+              property.operation === 'venta' ? 'bg-[var(--primary)]' : 'bg-[var(--primary-light)]'
             }`}>
               {property.operation === 'venta' ? 'Venta' : 'Alquiler'}
             </span>
@@ -54,7 +54,7 @@ export function PropertyCard({ property }: PropertyCardProps) {
         </div>
 
         <div className="p-5">
-          <h3 className="text-lg font-semibold text-[var(--foreground)] mb-2 line-clamp-1 group-hover:text-[var(--accent)] transition-colors">
+          <h3 className="text-lg font-semibold text-[var(--foreground)] mb-2 line-clamp-1 group-hover:text-[var(--primary)] transition-colors">
             {property.title}
           </h3>
           

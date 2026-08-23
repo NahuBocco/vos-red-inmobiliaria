@@ -73,7 +73,7 @@ function PropertyFiltersContent() {
           <select
             value={filters.operation}
             onChange={(e) => setFilters({ ...filters, operation: e.target.value })}
-            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)] bg-white"
+            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)] bg-white"
           >
             {operations.map((op) => (
               <option key={op.value} value={op.value}>
@@ -90,7 +90,7 @@ function PropertyFiltersContent() {
           <select
             value={filters.type}
             onChange={(e) => setFilters({ ...filters, type: e.target.value })}
-            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)] bg-white"
+            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)] bg-white"
           >
             {propertyTypes.map((type) => (
               <option key={type.value} value={type.value}>
@@ -107,7 +107,7 @@ function PropertyFiltersContent() {
           <select
             value={filters.neighborhood}
             onChange={(e) => setFilters({ ...filters, neighborhood: e.target.value })}
-            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)] bg-white"
+            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)] bg-white"
           >
             <option value="">Todos los barrios</option>
             {neighborhoods.map((n) => (
@@ -127,7 +127,7 @@ function PropertyFiltersContent() {
             value={filters.minPrice}
             onChange={(e) => setFilters({ ...filters, minPrice: e.target.value })}
             placeholder="Ej: 50000"
-            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)]"
+            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"
           />
         </div>
 
@@ -140,7 +140,7 @@ function PropertyFiltersContent() {
             value={filters.maxPrice}
             onChange={(e) => setFilters({ ...filters, maxPrice: e.target.value })}
             placeholder="Ej: 200000"
-            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)]"
+            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"
           />
         </div>
 
@@ -151,7 +151,7 @@ function PropertyFiltersContent() {
           <select
             value={filters.minBedrooms}
             onChange={(e) => setFilters({ ...filters, minBedrooms: e.target.value })}
-            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--accent)] bg-white"
+            className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)] bg-white"
           >
             <option value="">Cualquiera</option>
             <option value="1">1+</option>
