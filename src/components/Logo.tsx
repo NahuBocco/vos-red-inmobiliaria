@@ -2,77 +2,137 @@
 
 interface LogoProps {
   className?: string;
-  size?: 'sm' | 'md' | 'lg';
+  size?: 'sm' | 'md' | 'lg' | 'xl';
+  showTagline?: boolean;
+  variant?: 'full' | 'icon';
 }
 
-export function Logo({ className = '', size = 'md' }: LogoProps) {
+export function Logo({ 
+  className = '', 
+  size = 'md', 
+  showTagline = false,
+  variant = 'full'
+}: LogoProps) {
   const sizes = {
-    sm: { width: 80, height: 32, fontSize: 18 },
-    md: { width: 120, height: 48, fontSize: 26 },
-    lg: { width: 180, height: 72, fontSize: 40 }
+    sm: { icon: 32, full: 100 },
+    md: { icon: 48, full: 140 },
+    lg: { icon: 64, full: 180 },
+    xl: { icon: 80, full: 220 }
   };
 
-  const { width, height, fontSize } = sizes[size];
+  const iconSize = sizes[size].icon;
+  const fullWidth = sizes[size].full;
+
+  if (variant === 'icon') {
+    return (
+      <svg
+        width={iconSize}
+        height={iconSize}
+        viewBox="0 0 100 100"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        className={className}
+        aria-label="√Vos Red Inmobiliaria"
+      >
+        <defs>
+          <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#0B1F3A" />
+            <stop offset="100%" stopColor="#1a3d5c" />
+          </linearGradient>
+        </defs>
+        <rect x="5" y="5" width="90" height="90" rx="12" fill="url(#logoGradient)" />
+        <path
+          d="M25 45 L45 75 L75 25"
+          stroke="white"
+          strokeWidth="8"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          fill="none"
+        />
+      </svg>
+    );
+  }
 
   return (
+    <div className={`flex flex-col items-start ${className}`}>
+      <div className="flex items-center gap-2">
+        <svg
+          width={iconSize}
+          height={iconSize}
+          viewBox="0 0 100 100"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-label="√Vos"
+        >
+          <defs>
+            <linearGradient id={`logoGradientFull-${size}`} x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#0B1F3A" />
+              <stop offset="100%" stopColor="#1a3d5c" />
+            </linearGradient>
+          </defs>
+          <rect x="5" y="5" width="90" height="90" rx="12" fill={`url(#logoGradientFull-${size})`} />
+          <path
+            d="M25 45 L45 75 L75 25"
+            stroke="white"
+            strokeWidth="8"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            fill="none"
+          />
+        </svg>
+        <div className="flex flex-col">
+          <span 
+            className="font-bold text-[var(--primary)] leading-tight"
+            style={{ fontSize: iconSize * 0.45 }}
+          >
+            √Vos
+          </span>
+          <span 
+            className="text-[var(--primary-light)] font-medium tracking-wide uppercase leading-tight"
+            style={{ fontSize: iconSize * 0.18 }}
+          >
+            Red Inmobiliaria
+          </span>
+        </div>
+      </div>
+      {showTagline && (
+        <span 
+          className="text-[var(--muted-foreground)] mt-1 tracking-widest uppercase"
+          style={{ fontSize: iconSize * 0.22, marginLeft: iconSize + 8 }}
+        >
+          El Mejor Comienzo
+        </span>
+      )}
+    </div>
+  );
+}
+
+export function LogoIcon({ className = '', size = 48 }: { className?: string; size?: number }) {
+  return (
     <svg
-      width={width}
-      height={height}
-      viewBox="0 0 120 48"
+      width={size}
+      height={size}
+      viewBox="0 0 100 100"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
       aria-label="√Vos Red Inmobiliaria"
     >
-      <text
-        x="4"
-        y="32"
-        fontFamily="system-ui, -apple-system, sans-serif"
-        fontSize={fontSize}
-        fontWeight="700"
-        fill="#0B1F3A"
-      >
-        √Vos
-      </text>
-      <rect x="0" y="40" width="115" height="3" fill="#0d9488" rx="1.5" />
-    </svg>
-  );
-}
-
-export function LogoFull({ className = '' }: { className?: string }) {
-  return (
-    <div className={`flex flex-col ${className}`}>
-      <svg
-        width="160"
-        height="56"
-        viewBox="0 0 160 56"
+      <defs>
+        <linearGradient id="logoGradientIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stopColor="#0B1F3A" />
+          <stop offset="100%" stopColor="#1a3d5c" />
+        </linearGradient>
+      </defs>
+      <rect x="5" y="5" width="90" height="90" rx="12" fill="url(#logoGradientIcon)" />
+      <path
+        d="M25 45 L45 75 L75 25"
+        stroke="white"
+        strokeWidth="8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
         fill="none"
-        xmlns="http://www.w3.org/2000/svg"
-        aria-label="√Vos Red Inmobiliaria"
-      >
-        <text
-          x="4"
-          y="36"
-          fontFamily="system-ui, -apple-system, sans-serif"
-          fontSize="32"
-          fontWeight="700"
-          fill="#0B1F3A"
-        >
-          √Vos
-        </text>
-        <text
-          x="4"
-          y="52"
-          fontFamily="system-ui, -apple-system, sans-serif"
-          fontSize="11"
-          fontWeight="500"
-          fill="#0d9488"
-          letterSpacing="0.5"
-        >
-          RED INMOBILIARIA
-        </text>
-        <rect x="0" y="54" width="155" height="2" fill="#0d9488" rx="1" />
-      </svg>
-    </div>
+      />
+    </svg>
   );
 }
