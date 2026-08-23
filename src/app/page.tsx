@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { PropertyCard } from '@/components/PropertyCard';
 import { getFeaturedProperties } from '@/lib/properties-store';
-import { LogoFull } from '@/components/Logo';
 
 export default function HomePage() {
   const featuredProperties = getFeaturedProperties().slice(0, 3);
@@ -13,36 +12,31 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80')] bg-cover bg-center opacity-10" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="flex justify-center mb-6">
-            <svg
-              width="200"
-              height="80"
-              viewBox="0 0 200 80"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <text
-                x="30"
-                y="50"
-                fontFamily="system-ui, -apple-system, sans-serif"
-                fontSize="48"
-                fontWeight="700"
-                fill="white"
+            <div className="flex items-center gap-4">
+              <svg
+                width="80"
+                height="80"
+                viewBox="0 0 100 100"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
               >
-                √Vos
-              </text>
-              <text
-                x="30"
-                y="68"
-                fontFamily="system-ui, -apple-system, sans-serif"
-                fontSize="12"
-                fontWeight="500"
-                fill="#0d9488"
-                letterSpacing="1"
-              >
-                RED INMOBILIARIA
-              </text>
-            </svg>
+                <rect x="5" y="5" width="90" height="90" rx="12" fill="rgba(255,255,255,0.15)" />
+                <path
+                  d="M25 45 L45 75 L75 25"
+                  stroke="white"
+                  strokeWidth="8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  fill="none"
+                />
+              </svg>
+              <div className="text-left">
+                <span className="text-4xl md:text-5xl font-bold block">√Vos</span>
+                <span className="text-sm md:text-base tracking-widest uppercase text-gray-300 block">Red Inmobiliaria</span>
+              </div>
+            </div>
           </div>
+          <p className="text-lg md:text-xl text-gray-300 italic mb-4">El Mejor Comienzo</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
             Tu hogar ideal en Córdoba
           </h1>
@@ -53,7 +47,7 @@ export default function HomePage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/propiedades?operation=venta"
-              className="px-8 py-4 bg-[var(--accent)] hover:bg-[var(--accent-light)] text-white rounded-lg font-semibold transition-colors text-lg"
+              className="px-8 py-4 bg-white hover:bg-gray-100 text-[var(--primary)] rounded-lg font-semibold transition-colors text-lg"
             >
               Ver propiedades en venta
             </Link>
@@ -183,7 +177,7 @@ export default function HomePage() {
           </p>
           <Link
             href="/contacto"
-            className="inline-block px-8 py-4 bg-[var(--accent)] hover:bg-[var(--accent-light)] text-white rounded-lg font-semibold transition-colors text-lg"
+            className="inline-block px-8 py-4 bg-white hover:bg-gray-100 text-[var(--primary)] rounded-lg font-semibold transition-colors text-lg"
           >
             Contactanos ahora
           </Link>
