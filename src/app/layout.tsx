@@ -5,7 +5,13 @@ import { Footer } from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: '√Vos Red Inmobiliaria | Córdoba Capital',
-  description: 'Tu inmobiliaria de confianza en Córdoba Capital. Propiedades en venta y alquiler: casas, departamentos, terrenos y más.',
+  description: 'Tu inmobiliaria de confianza en Córdoba Capital. Propiedades en venta y alquiler: casas, departamentos, terrenos y más. El Mejor Comienzo.',
+  icons: {
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+    ],
+    apple: '/icon.svg',
+  },
 };
 
 export default function RootLayout({
